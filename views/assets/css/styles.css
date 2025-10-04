@@ -1,0 +1,3847 @@
+:root {
+    /* Colors: */
+    --unnamed-color-ffffff: #FFFFFF;
+    --unnamed-color-e1e1e1: #E1E1E1;
+    --unnamed-color-9e9e9e: #9E9E9E;
+    --unnamed-color-c6c6c6: #C6C6C6;
+    --unnamed-color-232323: #232323;
+    --unnamed-color-f7f7f7: #F7F7F7;
+    /* Font/text values */
+    --unnamed-font-family-overpass: Overpass;
+    --unnamed-font-style-normal: normal;
+    --unnamed-font-weight-300: 300px;
+    --unnamed-font-weight-normal: normal;
+    --unnamed-font-weight-bold: bold;
+    --unnamed-font-size-18: 18px;
+    --unnamed-font-size-20: 20px;
+    --unnamed-font-size-25: 25px;
+    --unnamed-font-size-28: 28px;
+    --unnamed-font-size-30: 30px;
+    --unnamed-character-spacing-0: 0px;
+    --unnamed-line-spacing-27: 27px;
+    --unnamed-line-spacing-29: 29px;
+    --unnamed-line-spacing-37: 37px;
+    --unnamed-line-spacing-41: 41px;
+    --unnamed-line-spacing-45: 45px;
+}
+
+
+/* Character Styles */
+
+.unnamed-character-style-1 {
+    font-family: var(--unnamed-font-family-overpass);
+    font-style: var(--unnamed-font-style-normal);
+    font-weight: var(--unnamed-font-weight-bold);
+    font-size: var(--unnamed-font-size-25);
+    line-height: var(--unnamed-line-spacing-37);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-000000);
+}
+
+.unnamed-character-style-2 {
+    font-family: var(--unnamed-font-family-overpass);
+    font-style: var(--unnamed-font-style-normal);
+    font-weight: var(--unnamed-font-weight-300);
+    font-size: var(--unnamed-font-size-18);
+    line-height: var(--unnamed-line-spacing-27);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-9e9e9e);
+}
+
+.unnamed-character-style-3 {
+    font-family: var(--unnamed-font-family-overpass);
+    font-style: var(--unnamed-font-style-normal);
+    font-weight: var(--unnamed-font-weight-bold);
+    font-size: var(--unnamed-font-size-30);
+    line-height: var(--unnamed-line-spacing-45);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-000000);
+}
+
+.unnamed-character-style-4 {
+    font-family: var(--unnamed-font-family-overpass);
+    font-style: var(--unnamed-font-style-normal);
+    font-weight: var(--unnamed-font-weight-normal);
+    font-size: var(--unnamed-font-size-20);
+    line-height: var(--unnamed-line-spacing-29);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-000000);
+}
+
+.unnamed-character-style-5 {
+    font-family: var(--unnamed-font-family-overpass);
+    font-style: var(--unnamed-font-style-normal);
+    font-weight: var(--unnamed-font-weight-normal);
+    font-size: var(--unnamed-font-size-28);
+    line-height: var(--unnamed-line-spacing-41);
+    letter-spacing: var(--unnamed-character-spacing-0);
+    color: var(--unnamed-color-000000);
+}
+
+@font-face {
+    font-family: 'Segoe UI';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Segoe UI'), url('../fonts//segoeui.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass-Reg';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass-Reg'), url('../fonts/Overpass_Regular.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass Italic'), url('../fonts/overpassitalic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass Thin';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass Thin'), url('../fonts/overpassthin.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass Thin Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass Thin Italic'), url('../fonts/overpassthinitalic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass ExtraLight';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass ExtraLight'), url('../fonts/overpassextralight.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass ExtraLight Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass ExtraLight Italic'), url('../fonts/overpassextralightitalic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass Light';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass Light'), url('../fonts/overpasslight.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass Light Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass Light Italic'), url('../fonts/overpasslightitalic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass SemiBold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass SemiBold'), url('../fonts/overpasssemibold.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass SemiBold Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass SemiBold Italic'), url('../fonts/overpasssemibolditalic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass-Bold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass-Bold'), url('../fonts/Overpass_Bold.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass Bold Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass Bold Italic'), url('../fonts/overpassbolditalic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass ExtraBold';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass ExtraBold'), url('../fonts/overpassextrabold.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass ExtraBold Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass ExtraBold Italic'), url('../fonts/overpassextrabolditalic.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass Heavy';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass Heavy'), url('../fonts/overpassheavy.woff') format('woff');
+}
+
+@font-face {
+    font-family: 'Overpass Heavy Italic';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Overpass Heavy Italic'), url('../fonts/overpassheavyitalic.woff') format('woff');
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: transparent;
+    color: #fff;
+    font-size: 16px;
+    zoom: 0.8;
+}
+
+#nav2 {
+    background-color: #232323;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: white;
+    text-decoration: underline;
+    opacity: 0.7;
+}
+
+.rowimg {
+    margin-right: 0px !important;
+}
+
+
+/*Header*/
+
+.header-home {
+    background: url("../images/home_1.png") no-repeat center;
+    background-size: cover;
+    /*min-height: 100vh;*/
+}
+
+.header-home .navbar {
+    background-color: #232323 !important;
+}
+
+.contenedor {
+    width: 80%;
+    margin: auto;
+    display: flex;
+}
+
+.bg-btn {
+    background-color: #232323 !important;
+    color: #fff !important;
+    border-radius: 10px;
+}
+
+
+/*Navbar*/
+
+.navbar-nav {
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    padding-left: 0;
+    margin-bottom: 0;
+    list-style: none;
+}
+
+.navbar .nav-item .nav-link {
+    color: #fff;
+    margin-left: 35px;
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+    padding: 10px 0;
+}
+
+.telephone {
+    color: #fff;
+    margin-left: 35px;
+    font-size: 17px;
+    font-family: 'Overpass-Reg';
+    padding: 10px 0;
+}
+
+.navbar .nav-item .nav-link a.phone {
+    color: #fff;
+    margin-left: -10px !important;
+    font-size: 16px !important;
+    font-family: 'Overpass-Reg';
+}
+
+.nav-brand-right {
+    width: 24px;
+}
+
+.menu-bar {
+    font-size: 25px;
+    color: white;
+}
+
+.icono-phone {
+    margin-right: 15px !important;
+    font-size: 17px;
+}
+
+.img-logo {
+    margin-left: -10px;
+    width: 181px;
+    height: 25px;
+}
+
+.btn-language {
+    padding: 6px;
+    justify-content: center;
+    display: flex;
+    border-radius: 10px;
+    margin-left: 15px;
+}
+
+
+/* .margen-phone {
+    margin-right: 0px !important;
+} */
+
+
+/* Sidebar */
+
+.sidebar .nav-link {
+    color: black;
+    padding: 15px 20px;
+    font-family: 'Overpass-Reg';
+    font-size: 18px;
+}
+
+.terminos {
+    color: black;
+    padding: 15px 20px;
+    font-family: 'Overpass-Reg';
+    font-size: 13px;
+}
+
+.btn-close {
+    color: #212529;
+    background-color: transparent;
+    border-color: transparent;
+}
+
+.modal.left .modal-dialog {
+    width: 320px;
+    height: 100%;
+    -webkit-transform: translate3d(0%, 0, 0);
+    -ms-transform: translate3d(0%, 0, 0);
+    -o-transform: translate3d(0%, 0, 0);
+    transform: translate3d(0%, 0, 0);
+}
+
+.modal.left .modal-content {
+    overflow-y: auto;
+}
+
+.modal.left.fade .modal-dialog {
+    left: -320px;
+    -webkit-transition: opacity 0.3s linear, left 0.3s ease-out;
+    -moz-transition: opacity 0.3s linear, left 0.3s ease-out;
+    -o-transition: opacity 0.3s linear, left 0.3s ease-out;
+    transition: opacity 0.3s linear, left 0.3s ease-out;
+}
+
+.modal.left.fade.show .modal-dialog {
+    left: 0;
+}
+
+
+/* Modal Style */
+
+.modal-content {
+    border-radius: 0;
+    border: none;
+}
+
+.modal-header {
+    border-bottom-color: #eeeeee;
+    background-color: #fafafa;
+    width: 100%;
+    justify-content: space-between;
+    display: inline-block !important;
+}
+
+
+/* PAGE HOME */
+
+
+/* Header Search */
+
+.btn-venta {
+    display: block;
+    width: 136px;
+    height: 45px;
+    background-color: #232323;
+}
+
+.btn-alquiler {
+    display: block;
+    width: 136px;
+    height: 45px;
+}
+
+.btn-busq {
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    display: block;
+    margin: auto;
+}
+
+.card-search {
+    /* width: 85% !important;
+    border-radius: 10px; */
+    width: 968px;
+    border-radius: 10px;
+}
+
+.card-search input,
+.card-search select {
+    font-size: 16px;
+    height: 51px;
+    border-radius: 10px;
+    font-family: 'Overpass-Reg';
+}
+
+.search {
+    width: 100%;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-end;
+    padding-bottom: 50px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.search h2,
+.search p {
+    margin-bottom: 0px;
+}
+
+.busquedas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin: 70px 0;
+}
+
+.card-head {
+    background: #000000 0% 0% no-repeat padding-box;
+    border-radius: 7px;
+    opacity: 0.32;
+    padding: 20px;
+    color: white;
+}
+
+.card-head h2 {
+    opacity: 1;
+    font-size: 30px;
+    font-family: 'Overpass-Reg';
+}
+
+.card-head h2 b {
+    opacity: 1;
+    font-size: 30px;
+    font-family: 'Overpass-Bold';
+}
+
+.card-but {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.card-but button {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+.card-bod {
+    width: 100% !important;
+    background: white;
+    padding: 0 30px;
+}
+
+.help {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-end;
+    padding: 100px;
+    margin-top: 100px;
+    padding-bottom: 50px;
+}
+
+.boton-help {
+    cursor: pointer;
+    display: inline-block;
+    border: 0;
+    font-weight: bold;
+    padding: 10px 25px;
+    background: #fff;
+    color: #232323;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+}
+
+.boton-help:hover {
+    opacity: 0.9;
+    color: #232323 !important;
+    text-decoration: none;
+}
+
+.boton-help img {
+    width: 29px;
+    height: 29px;
+    margin-left: 10px;
+}
+
+select {
+    background-image: url("../images/icon-select.svg");
+    background-repeat: no-repeat;
+    background-position: right center;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    -o-appearance: none;
+    appearance: none;
+    background-size: 30px 6px;
+}
+
+select::-ms-expand {
+    display: none;
+    /*Evita que se muestre la flecha por defecto en versiones de IE*/
+}
+
+.input-group>.custom-select:not(:last-child),
+.input-group>.form-control:not(:last-child) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.input-group>.custom-file,
+.input-group>.custom-select,
+.input-group>.form-control,
+.input-group>.form-control-plaintext .input-search {
+    border-right: none !important;
+}
+
+.input-group>.input-group-append>.btn,
+.input-group>.input-group-append>.input-group-text,
+.input-group>.input-group-prepend:first-child>.btn:not(:first-child),
+.input-group>.input-group-prepend:first-child>.input-group-text:not(:first-child),
+.input-group>.input-group-prepend:not(:first-child)>.btn,
+.input-group>.input-group-prepend:not(:first-child)>.input-group-text .icon-search {
+    color: #9E9E9E;
+    border-right: 1px solid #ced4da !important;
+    border-top: 1px solid #ced4da !important;
+    border-bottom: 1px solid #ced4da !important;
+    background: transparent;
+    border-left: none;
+    /* border-radius: 10px; */
+}
+
+
+/* Section Destacados */
+
+.boton {
+    /* cursor: pointer;
+    display: inline-block;
+    border: 0;
+    font-weight: bold;
+    padding: 5px 50px;
+    background: #232323;
+    color: #fff;
+    font-size: 15px;
+    border: 1px solid #fff;
+    border-radius: 10px; */
+    justify-content: center;
+    cursor: pointer;
+    display: inline-block;
+    border: 0;
+    font-weight: bold;
+    padding: 5px 50px;
+    background: #232323;
+    color: #fff;
+    font-size: 16px;
+    border: 1px solid #fff;
+    border-radius: 10px;
+    height: 45px;
+    align-items: center;
+    display: flex;
+}
+
+.boton:hover {
+    opacity: 0.9;
+    color: white !important;
+    text-decoration: none;
+}
+
+.destacados {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 50px;
+    margin-bottom: 20px;
+    color: #fff;
+    margin-top: 40px;
+}
+
+.destacados h2 {
+    margin-bottom: 20px;
+    letter-spacing: 0px;
+    color: #000000;
+    font-size: 32px;
+    font-family: 'Overpass-Reg';
+    margin-top: 20px;
+}
+
+.destacados h2 b {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #000000;
+    font-size: 28px;
+    font-family: 'Overpass-Bold';
+}
+
+.destacados .boton a {
+    margin-top: 20px;
+}
+
+.destacados .boton {
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+    z-index: 1000;
+}
+
+.btn-flecha {
+    margin-top: -30px;
+    width: 62px;
+    height: 62px;
+    background-color: #F7F7F7;
+    justify-content: center;
+    align-self: center;
+    align-items: center;
+}
+
+.icon-flecha {
+    width: 19px !important;
+    color: #232323;
+    font-size: 25px
+}
+
+.card-title {
+    font-size: 26px;
+    font-family: 'Overpass ExtraBold';
+    display: block;
+}
+
+.card-title p {
+    font-size: 22px;
+    font-family: 'Overpass-Reg';
+    display: contents;
+    margin-left: 15px;
+}
+
+.card-text {
+    font-size: 22px;
+    font-family: 'Overpass-Bold';
+    color: #C6C6C6;
+}
+
+.card-text-two {
+    font-size: 22px;
+    font-family: 'Overpass SemiBold';
+    color: #232323;
+    margin-top: -11px;
+}
+
+.card-text-tree {
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+    color: #232323;
+    margin-top: -15px;
+}
+
+.card-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 70px 0;
+}
+
+.card-info .card-body {
+    color: black;
+    text-align: start;
+}
+
+.row-info {
+    /* display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-right: 0px;
+    margin-left: -15px;
+    width: 100%;
+    align-self: center;
+    align-items: center; */
+    /* display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    zoom: 0.8; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    zoom: 0.77;
+}
+
+.det-info {
+    margin: auto;
+}
+
+.buttons-card {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-left: auto;
+}
+
+.boton-card {
+    cursor: pointer;
+    display: flex;
+    border: 0;
+    font-weight: bold;
+    padding: 10px 30px;
+    background: #232323;
+    color: #fff;
+    font-size: 16px;
+    border: 1px solid #232323;
+    border-radius: 10px;
+    justify-content: center;
+    margin-left: auto;
+    font-family: 'Overpass-Reg';
+    height: 46px;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+}
+
+.boton-card:hover {
+    opacity: 0.9;
+    color: white !important;
+    text-decoration: none;
+}
+
+.btn-fav {
+    cursor: pointer;
+    display: flex;
+    border: 0;
+    font-weight: bold;
+    padding: 10px;
+    background: white;
+    color: #fff;
+    font-size: 15px;
+    border: 1px solid #707070;
+    border-radius: 10px;
+    width: 55px;
+    height: 42px;
+    margin-right: 150px;
+    justify-content: center;
+}
+
+.btn-fav-gal {
+    cursor: pointer;
+    display: flex;
+    border: 0;
+    font-weight: bold;
+    padding: 10px;
+    background: white;
+    color: #fff;
+    font-size: 15px;
+    border: 1px solid #707070;
+    border-radius: 10px;
+    width: 55px;
+    height: 42px;
+    margin-left: auto;
+    justify-content: center;
+}
+
+.boton-fav:hover {
+    opacity: 0.9;
+    background-color: #232323 !important;
+    text-decoration: none;
+}
+
+
+/* Section Valorar Propiedad */
+
+.valoremos {
+    width: 100%;
+    background: url("../images/bgpropiedad1.png") no-repeat center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 50px;
+    margin-bottom: 20px;
+    color: #fff;
+    margin-top: -120px;
+}
+
+.valoremos h2 {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #000000;
+    font-size: 32px;
+    font-family: 'Overpass-Reg';
+}
+
+.valoremos h2 b {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #000000;
+    font-size: 28px;
+    font-family: 'Overpass-Bold';
+}
+
+.valoremos p {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #000000;
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+}
+
+.card-prop {
+    width: 85% !important;
+    border-radius: 10px;
+    background-color: gray;
+    /* opacity: 0.5; */
+    padding: 50px;
+    margin-top: 50px;
+}
+
+.val-propiedad {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-end;
+    padding-bottom: 50px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.btn-form-val {
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+    font-family: 'Overpass-Reg';
+    width: 272px;
+    height: 50px;
+    align-items: center;
+}
+
+.valoremos .form-group .form-control {
+    border-radius: 10px;
+    color: #232323;
+    font-family: 'Overpass SemiBold';
+    height: 50px;
+    font-size: 16px;
+}
+
+.valoremos select {
+    background-image: url("../images/icon-select.svg");
+    background-repeat: no-repeat;
+    background-position: right center;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    -o-appearance: none;
+    appearance: none;
+    background-size: 30px 6px;
+}
+
+.valoremos select::-ms-expand {
+    display: none;
+    /*Evita que se muestre la flecha por defecto en versiones de IE*/
+}
+
+
+/* Section Recibe Noticias */
+
+.rec-noticias {
+    width: 100%;
+    background: url("../images/bgnoticias1.png") no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 0 50px;
+    /* margin-bottom: 20px; */
+    color: #fff;
+    margin-top: -30px;
+}
+
+.noticias {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-end;
+    padding-bottom: 0px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.rec-noticias h2 {
+    letter-spacing: 0px;
+    color: #fff;
+    font-size: 28px;
+    font-family: 'Overpass-Bold';
+    margin-top: 120px;
+}
+
+.card-noticias {
+    border-radius: 10px;
+    background-color: transparent;
+    margin-top: 40px;
+}
+
+.card-noticias .btn-enviar {
+    font-family: 'Overpass-Reg';
+    width: 153px;
+    height: 59px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.card-noticias .input-group>.custom-select:not(:last-child),
+.card-noticias .input-group>.form-control:not(:last-child) {
+    border-top-right-radius: 10px !important;
+    border-bottom-right-radius: 10px !important;
+}
+
+.card-noticias .input-group>.input-group-append>.btn,
+.card-noticias .input-group>.input-group-append>.input-group-text,
+.card-noticias .input-group>.input-group-prepend:first-child>.btn:not(:first-child),
+.card-noticias .input-group>.input-group-prepend:first-child>.input-group-text:not(:first-child),
+.card-noticias .input-group>.input-group-prepend:not(:first-child)>.btn,
+.card-noticias .input-group>.input-group-prepend:not(:first-child)>.input-group-text {
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    width: 200px;
+    font-family: 'Overpass-Reg';
+}
+
+.card-noticias .form-group .form-control {
+    border-radius: 10px;
+    color: #232323;
+    font-family: 'Overpass SemiBold';
+    width: 391px;
+    height: 59px;
+}
+
+.card-noticias .form-check-inline .form-check-input {
+    position: static;
+    margin-top: 0;
+    margin-right: 15px;
+    margin-left: 0;
+}
+
+
+/* Section Contacto */
+
+.contacto {
+    width: 100%;
+    /* height: 500px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 50px;
+    /* margin-bottom: 20px; */
+    color: white;
+    background-color: #232323;
+}
+
+.card-contacto {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 55px;
+    margin-bottom: 50px;
+    margin-top: 70px;
+}
+
+.form-contact {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background-color: #484848;
+    background-clip: border-box;
+    border-radius: .25rem;
+    padding: 30px;
+}
+
+.form-contact h2 {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #ffffff;
+    font-size: 30px;
+    font-family: 'Overpass-Bold';
+    text-align: start;
+    margin-bottom: 30px;
+}
+
+.form-contact p {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #ffffff;
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+    text-align: start;
+}
+
+.text-term {
+    text-align: justify;
+    color: #ffffff;
+    font-family: 'Overpass-Reg';
+    font-size: 16px;
+    margin-left: 15px;
+}
+
+.form-contact button {
+    background-color: #232323;
+    font-family: 'Overpass-Bold';
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    /* width: 309px;
+    height: 59px; */
+    width: 470px;
+    height: 59px;
+    justify-content: center;
+    align-items: center;
+}
+
+.inputcheck {
+    width: 19px;
+    height: 22px;
+    margin-top: 0px;
+}
+
+.form-contact .form-control {
+    background-color: #E1E1E1;
+    color: #000000;
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+}
+
+.form-contact a {
+    color: #ffffff;
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+}
+
+.info-contact {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background-color: #fff;
+    background-clip: border-box;
+}
+
+.info-contact h2 {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #fff;
+    font-size: 29px;
+    font-family: 'Overpass-Reg';
+    text-align: start;
+}
+
+.info-contact h2 b {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #fff;
+    font-size: 29px;
+    font-family: 'Overpass-Bold';
+    text-align: start;
+}
+
+.info-contact p {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #fff;
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+    text-align: start;
+}
+
+.img-google {
+    width: 22px;
+    height: 22px;
+    margin-right: 15px;
+}
+
+.btn-maps {
+    margin: 30px 0;
+    width: 234px;
+    height: 46px;
+    font-size: 17px;
+    font-family: 'Overpass-Reg';
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+}
+
+.info-contact a img.logof {
+    width: 357px;
+    height: 50px;
+}
+
+.info-contact .redess a img {
+    width: 34px;
+    height: 34px;
+}
+
+
+/* Footer */
+
+.footer-home {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background-color: #232323;
+    color: #9E9E9E;
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+}
+
+.img-footer {
+    width: 357px;
+    height: 50px;
+}
+
+
+/* PAGE BLOG */
+
+
+/* Header blog */
+
+.header-blog {
+    background: url("../images/bgblog1.png") no-repeat center;
+    background-size: cover;
+    /*min-height: 100vh;*/
+}
+
+.header-blog .navbar {
+    background-color: #232322;
+}
+
+.blog {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    text-align: center;
+    justify-content: center;
+    padding-bottom: 50px;
+    margin-bottom: 20px;
+    color: #fff;
+    background: url(../images/bgblog1.png) no-repeat center center/cover;
+    padding: 150px 0 50px;
+    padding-left: 200px;
+}
+
+.blog h2,
+.blog p {
+    margin-bottom: 0px;
+}
+
+.card-blog {
+    background-color: white;
+    color: #232323;
+    text-align: start;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 650px;
+}
+
+.card-blog-head {
+    width: 100% !important;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.card-blog-head h2 {
+    font-size: 45px;
+    font-family: 'Overpass-Reg';
+}
+
+.card-blog-head b {
+    font-size: 45px;
+    font-family: 'Overpass-Bold';
+}
+
+.card-blog-head p {
+    font-size: 23px;
+    font-family: 'Overpass-Bold';
+    margin-top: 16px;
+}
+
+.card-blog-head small {
+    font-size: 13px;
+    font-family: 'Overpass Light';
+    margin-top: 20px;
+    align-self: center;
+}
+
+.card-blog-head span {
+    margin-top: 10px;
+    color: #9E9E9E;
+    padding: 5px 15px;
+    font-family: 'Overpass Light';
+    font-size: 14px;
+}
+
+.card-blog-bod p {
+    font-size: 14px;
+    font-family: 'Overpass-Reg';
+    margin-top: 15px;
+}
+
+.card-blog-foot a {
+    font-family: 'Overpass-Bold';
+    text-decoration: none;
+}
+
+.card-blog-foot a,
+.card-blog-foot .flechas {
+    margin-top: 25px;
+    display: flex;
+    font-size: 14px;
+    font-family: 'Overpass-Bold';
+}
+
+.card-blog-foot .flechas a {
+    margin: 0 15px;
+}
+
+
+/* Section Busqueda  blog*/
+
+.busqueda-blog {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 100px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.cardbusqueda-blog {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    margin-bottom: 50px;
+    /* display: flex;
+    border-right: 1px solid gray;
+    margin-right: auto;
+    padding-left: 200px;
+    width: 40%;
+    border-right: 1px solid gray; */
+}
+
+.busquedasearch-blog {
+    /*  margin-right: auto;
+    padding-left: 150px; */
+}
+
+.card-articles {
+    width: 60%;
+    height: 100%;
+    display: inline-block;
+}
+
+.card-articles h2 {
+    text-align: start;
+    font-size: 28px;
+    font-family: 'Overpass-Bold';
+    color: #232323;
+    padding: 30px 0px;
+    display: flex;
+}
+
+.card-articles .input-group>.custom-select:not(:last-child),
+.card-articles .input-group>.form-control:not(:last-child) {
+    border-top-right-radius: 0px !important;
+    border-bottom-right-radius: 0px !important;
+    border-radius: 10px;
+    height: 60px;
+}
+
+.card-articles .input-group>.input-group-append>.btn,
+.card-articles .input-group>.input-group-append>.input-group-text,
+.card-articles .input-group>.input-group-prepend:first-child>.btn:not(:first-child),
+.card-articles .input-group>.input-group-prepend:first-child>.input-group-text:not(:first-child),
+.card-articles .input-group>.input-group-prepend:not(:first-child)>.btn,
+.card-articles .input-group>.input-group-prepend:not(:first-child)>.input-group-text {
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    font-family: 'Overpass-Reg';
+}
+
+.card-articles .form-group .form-control {
+    border-radius: 10px;
+    color: #232323;
+    font-family: 'Overpass SemiBold';
+    height: 50px;
+    width: 400px;
+}
+
+.card-art {
+    margin-bottom: 30px;
+    margin-top: -10px;
+    padding-right: 40px;
+}
+
+.card-art img.imgcard {
+    width: 150px;
+    justify-content: center;
+    display: flex;
+}
+
+.card-art p.card-text-art {
+    font-size: 14px;
+    font-family: 'Overpass-Bold';
+    color: #232323;
+    padding: 20px 15px;
+    text-align: start;
+    justify-content: center;
+}
+
+.card-art img.ver-art {
+    display: flex;
+    justify-content: center;
+    width: 7px;
+}
+
+.cat h2,
+.etiq h2 {
+    color: #000000;
+    font-family: 'Overpass-Bold';
+    font-size: 22px;
+}
+
+.cat p {
+    color: #000000;
+    font-family: 'Overpass-Reg';
+    font-size: 20px;
+    text-align: start;
+}
+
+.etiq div.etiquetas {
+    display: inline-block;
+    padding: 0 30px;
+}
+
+.etiq div.etiquetas span {
+    padding: 10px 20px;
+    margin: 0 5px;
+    color: #9E9E9E;
+    font-family: 'Overpass-Reg';
+    font-size: 18px;
+    text-align: left;
+    background-color: #F7F7F7;
+}
+
+.busquedainfo-blog .input-group>.custom-select:not(:last-child),
+.input-group>.form-control:not(:last-child) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    font-size: 20px;
+    font-family: 'Overpass-Reg';
+    color: #9E9E9E;
+}
+
+.busquedainfo-blog .card-body .card-title {
+    color: #232323;
+    font-family: 'Overpass-Bold';
+    font-size: 16px;
+    margin: 15px 0px;
+}
+
+.busquedainfo-blog .card-body .card-text-two {
+    font-size: 20px;
+    font-family: 'Overpass ExtraBold';
+    color: #232323;
+    margin: -5px 0 5px 0;
+}
+
+.busquedainfo-blog .card-body .card-text {
+    font-size: 16px;
+    font-family: 'Overpass Light';
+    margin-top: 15px;
+    color: #9E9E9E;
+}
+
+.info-badge {
+    display: flex;
+    position: absolute;
+    top: 0;
+    padding: 130px 5px;
+}
+
+.info-badge span {
+    margin: 0 0 0 10px;
+    padding: 10px 20px;
+    color: #9E9E9E;
+    font-family: 'Overpass Light';
+    font-size: 18px;
+    background: #F7F7F7;
+}
+
+.card-footer small {
+    font-size: 14px;
+    font-family: 'Overpass-Bold';
+    color: #9E9E9E !important;
+}
+
+.page-link {
+    position: relative;
+    display: block;
+    padding: .5rem .75rem;
+    margin-left: -1px;
+    line-height: 1.25;
+    color: #232323;
+    background-color: #fff;
+    border: 1px solid white;
+}
+
+a.page-link:hover {
+    z-index: 2;
+    color: #232323;
+    text-decoration: none;
+    background-color: #e9ecef;
+    border-color: #dee2e6;
+}
+
+.page-item.active .page-link {
+    z-index: 3;
+    color: #fff;
+    background-color: #232323;
+    border-color: #232323;
+    border-radius: 10px !important;
+    font-size: 18px;
+    font-family: 'Overpass SemiBold';
+}
+
+.text-art {
+    font-size: 20px;
+    color: #000000;
+    padding: 30px 0;
+}
+
+
+/* Footer */
+
+.footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background-color: #232323;
+    color: white;
+    display: flex;
+    justify-content: center;
+    height: 100%;
+    font-size: 15px;
+    font-family: 'Overpass-Reg';
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 100px;
+}
+
+.footer-grid h2 {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #fff;
+    font-size: 37px;
+    font-family: 'Overpass-Reg';
+    text-align: start;
+    display: flex;
+}
+
+.footer-grid h2.opc {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #fff;
+    font-size: 30px;
+    font-family: 'Overpass-Bold';
+    text-align: start;
+    display: flex;
+}
+
+.footer-grid h2 b {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #fff;
+    font-size: 37px;
+    font-family: 'Overpass-Bold';
+    text-align: start;
+    margin-right: 10px;
+}
+
+.footer-grid p {
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #fff;
+    font-size: 20px;
+    font-family: 'Overpass-Reg';
+    text-align: start;
+}
+
+.footer-grid img.img-logof {
+    width: 371px;
+    height: 52px;
+}
+
+.footer-grid a.logoredes {
+    padding: 0 9px;
+}
+
+
+/* DETALLE DE BLOG */
+
+.links-share {
+    display: inline-block;
+    position: relative;
+    top: 0;
+    margin-top: -68px;
+    background: #F7F7F7;
+    padding: 10px 15px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    margin-left: 68px;
+}
+
+.redes {
+    margin-top: -15px;
+}
+
+.links-share p {
+    color: #232323;
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+}
+
+.links-share a {
+    padding: 10px 30px;
+}
+
+.blog-detalle {
+    width: 100%;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    text-align: center;
+    justify-content: center;
+    padding-bottom: 50px;
+    margin-bottom: 20px;
+    color: #fff;
+    background: url(../images/bgblog1.png) no-repeat center center/cover;
+    padding: 150px 0 50px;
+    padding-left: 200px;
+}
+
+.info-det p {
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+    color: #000000;
+    text-align: justify;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.tit-det p {
+    font-size: 20px;
+    font-family: 'Overpass-Bold';
+    color: #000000;
+    text-align: justify;
+}
+
+.tit-det small {
+    font-size: 16px;
+    font-family: 'Overpass Light';
+    margin-top: 2px;
+    color: #232323 !important;
+}
+
+.info-det h2 {
+    font-size: 25px;
+    font-family: 'Overpass-Bold';
+    color: #000000;
+}
+
+.info-det span {
+    margin: 0 0 0 10px;
+    padding: 10px 20px;
+    color: #9E9E9E;
+    font-family: 'Overpass-Bold';
+    border-radius: 10px !important;
+    font-size: 18px;
+    background-color: #F7F7F7;
+}
+
+.info-det q {
+    font-size: 25px;
+    font-family: 'Overpass-Bold';
+    color: #000000;
+    text-align: left;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 0 40px;
+    border-left: 2px solid #232323;
+}
+
+.comentarios p {
+    margin-bottom: 20px;
+    letter-spacing: 0px;
+    color: #000000;
+    font-size: 25px;
+    font-family: 'Overpass-Bold';
+    text-align: start;
+}
+
+.info-coment p {
+    display: flex;
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #232323;
+    font-size: 28px;
+    font-family: 'Overpass-Reg';
+    text-align: start;
+    margin: 0 20px;
+}
+
+.info-coment small {
+    font-size: 18px;
+    font-family: 'Overpass Light';
+    margin-top: 5px;
+    color: #9E9E9E;
+    margin: 0 20px;
+}
+
+.comment p {
+    display: flex;
+    margin-bottom: 10px;
+    letter-spacing: 0px;
+    color: #000000;
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+    text-align: justify;
+    padding: 30px 0 0 110px;
+}
+
+.bordright {
+    border-right: 1px solid #C6C6C6;
+}
+
+
+/* PAGE EMPRESA */
+
+.header-empresa {
+    /* background: url("../images/bg-destacados.svg") no-repeat center;
+    background-size: cover; */
+    background-color: #fff;
+}
+
+.header-empresa .navbar {
+    /* background: url("../images/bg-destacados.svg") no-repeat center;
+    background-size: cover; */
+    background-color: #232323;
+}
+
+.busqa {
+    border-radius: 10px;
+}
+
+.empresa {
+    width: 100%;
+    display: inline-block;
+    flex-direction: column;
+    align-items: start;
+    text-align: center;
+    justify-content: center;
+    padding-bottom: 50px;
+    margin-bottom: 20px;
+    color: #232323;
+    background: #fff;
+    padding: 50px;
+}
+
+.empresa h6 {
+    text-align: center;
+    font-size: 20px;
+    font-family: 'Overpass-Reg';
+    color: #000000;
+}
+
+.empresa img.logo-emp {
+    width: 428px;
+    height: 59px;
+    margin: 20px 0 0 20px;
+}
+
+.empresa p {
+    text-align: center;
+    font-size: 16px;
+    padding: 50px 150px 0 150px;
+    font-family: 'Overpass-Reg';
+    color: #000000;
+}
+
+.img-head-emṕ {
+    width: 100%;
+    height: 680px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    text-align: center;
+    justify-content: center;
+    background: url(../images/oficina.png) no-repeat center center/cover;
+    /*  padding: 150px 0 50px;
+        padding-left: 200px; 
+        padding-bottom: 50px;  */
+    zoom: 0.8;
+}
+
+
+/* Section Elegimos */
+
+.elegirnos {
+    width: 100%;
+    /* height: 500px; */
+    flex-direction: column;
+    align-items: center;
+    text-align: start;
+    justify-content: flex-start;
+    padding: 50px;
+    margin-bottom: 20px;
+    color: #232323;
+}
+
+.elegirnos h2 {
+    font-size: 34px;
+    color: #000000;
+    font-family: 'Overpass-Bold';
+}
+
+.elegirnos p {
+    font-size: 18px;
+    color: #000000;
+    font-family: 'Overpass-Reg';
+}
+
+.elegirnos .card-body p {
+    font-size: 16px;
+    color: #000000;
+    font-family: 'Overpass-Reg';
+}
+
+.btn-cf {
+    width: 143px;
+    height: 43px;
+    margin: auto;
+    justify-content: center;
+    align-self: center;
+}
+
+.elegirnos .card-footer {
+    padding: .75rem 1.25rem;
+    background-color: white;
+    border-top: none;
+}
+
+
+/* Section Comentarios Clientes */
+
+.comentarios-clientes {
+    width: 100%;
+    /*  background: url("../images/comentarioscli.png") no-repeat center center/cover; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 0 50px;
+    /* margin-bottom: 20px; */
+    color: #fff;
+    margin-top: -30px;
+}
+
+.comenta-cli {
+    width: 100%;
+    /* height: 500px; */
+    display: inline-block;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 50px 0;
+    margin-bottom: 20px;
+    color: #232323;
+}
+
+.comenta-cli h2 {
+    font-size: 34px;
+    color: #000000;
+    font-family: 'Overpass-Bold';
+    text-align: left;
+}
+
+.comenta-cli p {
+    font-size: 18px;
+    color: #000000;
+    font-family: 'Overpass-Reg';
+    text-align: left;
+}
+
+.ccoment {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 25px;
+}
+
+.ccoment .card-com img {
+    width: 92px;
+    height: 92px;
+}
+
+.card-com .card-title {
+    font-size: 20px;
+    font-family: 'Overpass-Bold';
+    display: flex;
+    margin-left: 12px;
+}
+
+.card-com p {
+    font-size: 18px;
+    color: #000000;
+    font-family: 'Overpass-Reg';
+    text-align: left;
+    margin-left: 13px;
+}
+
+.card-com p.com {
+    font-size: 16px;
+    color: #000000;
+    font-family: 'Overpass-Reg';
+    text-align: left;
+    margin-left: 13px;
+}
+
+
+/*Section Iver Blog*/
+
+.iver-blog {
+    width: 100%;
+    /*  background: url("../images/comentarioscli.png") no-repeat center center/cover; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 0 50px;
+    /* margin-bottom: 20px; */
+    color: #fff;
+    margin-top: -30px;
+}
+
+.info-iverblog {
+    width: 100%;
+    /* height: 500px; */
+    display: inline-block;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 50px 0;
+    margin-bottom: 20px;
+    color: #232323;
+}
+
+.info-iverblog h2 {
+    font-size: 45px;
+    font-family: 'Overpass Light';
+}
+
+.info-iverblog b {
+    font-size: 45px;
+    font-family: 'Overpass ExtraBold';
+}
+
+.info-iverblog p {
+    font-size: 17px;
+    font-family: 'Overpass-Bold';
+    margin-top: 16px;
+}
+
+.info-iverblog a {
+    font-size: 18px;
+    font-family: 'Overpass-Bold';
+    color: #000000;
+    padding: 20px 0;
+    background-color: #F7F7F7 0% 0% no-repeat padding-box;
+    height: 50px;
+    display: inline-block;
+}
+
+.info-iverblog a:hover {
+    text-decoration: none
+}
+
+.info-iverblog a img {
+    padding-left: 35px;
+}
+
+.card-iverbot .card-title {
+    font-size: 16px;
+    font-family: 'Overpass-Bold';
+    display: block;
+}
+
+.card-iverbot .card-text-two {
+    font-size: 20px;
+    font-family: 'Overpass ExtraBold';
+    color: #232323;
+    margin-top: 0px;
+}
+
+.card-iverbot p {
+    font-size: 16px;
+    font-family: 'Overpass-Light';
+    margin-top: 16px;
+}
+
+
+/* PAGE FAVORITOS */
+
+.contact-gallery {
+    width: 100%;
+    /* display: flex; */
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-start;
+    padding: 0;
+    color: #000000;
+}
+
+.col-head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.head-fav {
+    display: inline-block;
+    text-align: justify;
+    padding: 50px 0;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+}
+
+.head-fav h2 {
+    font-size: 30px;
+    font-family: 'Overpass-Bold';
+}
+
+.head-fav p {
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+}
+
+.bg-card-fav {
+    /* background: url("../images/art5.png") no-repeat center center/cover; */
+    height: 100%;
+    width: 100%;
+}
+
+.pdl-5 {
+    padding-left: 10rem!important;
+}
+
+.arrow-head-fav {
+    display: flex;
+    text-align: justify;
+    justify-content: flex-end;
+    align-items: center;
+    align-self: flex-end;
+}
+
+.arrow-head-fav a {
+    color: #000000;
+    font-size: 14px;
+    font-family: 'Overpass-Bold';
+    display: flex;
+}
+
+.arrow-head-fav a:hover {
+    text-decoration: none;
+}
+
+.arrow-head-fav a img {
+    padding: 0 20px;
+}
+
+.arrow-fav-next {
+    background: #fff;
+    padding: 15px;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+    border-radius: 10px;
+}
+
+.card-imagen-text {
+    position: absolute;
+    bottom: 0;
+    color: #fff;
+    padding: 10px 40px;
+    text-align: left;
+    width: 95%;
+}
+
+.card-imagen-text img {
+    margin-left: auto;
+}
+
+.card-imagen-text p {
+    font-size: 16px;
+    font-family: 'Overpass-Bold';
+}
+
+.card-imagen-text h4 {
+    font-size: 19px;
+    font-family: 'Overpass ExtraBold';
+    margin-top: -14px;
+}
+
+.card-imagen-text h5 {
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+}
+
+
+/* Favoritos */
+
+.favoritos {
+    width: 100%;
+    /* height: 500px; */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: start;
+    justify-content: flex-start;
+    padding: 50px 20px;
+    margin-bottom: 20px;
+    color: #232323;
+}
+
+.card-fav .card-body b {
+    display: flex;
+    font-size: 22px;
+    font-family: 'Overpass-Bold';
+    margin-right: 10px;
+}
+
+.card-fav .card-body h4 {
+    display: flex;
+    font-size: 22px;
+    font-family: 'Overpass-Reg';
+    margin-right: 10px;
+}
+
+.card-fav .card-body p {
+    display: flex;
+    font-size: 14px;
+    font-family: 'Overpass-Bold';
+    margin-right: auto;
+    padding-top: 5px;
+}
+
+.card-fav .card-body p.text-head {
+    display: flex;
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+    margin-right: auto;
+    color: #C6C6C6 !important;
+    padding-top: 0;
+}
+
+.card-fav .card-body p.desc {
+    font-size: 20px;
+    font-family: 'Overpass-Reg';
+    color: #232323;
+    margin-right: auto;
+    margin-top: -14px;
+}
+
+.card-fav .card-body p.dir {
+    font-size: 20px;
+    font-family: 'Overpass-Bold';
+    color: #C6C6C6;
+    margin-right: auto;
+    margin-top: 7px;
+}
+
+.img-favorito {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 55px;
+    height: 46px;
+}
+
+.card-fav .card-body h5 {
+    font-size: 24px;
+    font-family: 'Overpass-Bold';
+    color: #232323;
+}
+
+.imgart-card {
+    width: 362px;
+    height: 266px;
+}
+
+
+/* PAGE DESTACADOS */
+
+.head-destacados {
+    width: 100%;
+    /* height: 500px; */
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 50px 250px;
+    margin-bottom: 20px;
+    color: #232323;
+}
+
+hr {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 0;
+    border-top: 1px solid #232323;
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr) !important;
+    gap: 15px;
+}
+
+.busqueda-dest {
+    width: 100%;
+    /* height: 500px; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: start;
+    justify-content: center;
+    padding: 50px 200px;
+    margin-bottom: 20px;
+    color: #232323;
+}
+
+.head-destacados h2 {
+    font-size: 28px;
+    font-family: 'Overpass-Reg';
+    color: #232323;
+}
+
+.head-destacados h2 b {
+    font-size: 28px;
+    font-family: 'Overpass-Bold';
+    color: #232323;
+}
+
+.card-but-busq {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.card-but-busq button {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+}
+
+.btn-card-busq1 {
+    font-size: 15px !important;
+    font-family: 'Overpass-Reg' !important;
+}
+
+.btn-card-busq1 img {
+    width: 15px;
+    height: 20px;
+    margin-right: 5px;
+}
+
+.btn-venta-busq {
+    display: block;
+    width: 126px;
+    height: 45px;
+    background-color: #232323;
+    font-size: 15px;
+    font-family: 'Overpass SemiBold';
+}
+
+.btn-alquiler-busq {
+    display: block;
+    width: 126px;
+    height: 45px;
+    color: #232323;
+    font-size: 15px;
+    font-family: 'Overpass-Reg';
+}
+
+.card-busq-1 {
+    background-color: #F7F7F7;
+    padding: 0 30px;
+}
+
+.card-busq-1 label.tit-card-busq1 {
+    color: #232323;
+    font-size: 17px;
+    font-family: 'Overpass-Reg';
+    margin: 20px 2px;
+}
+
+.card-busq-1 .input-group>.custom-select:not(:last-child),
+.input-group>.form-control:not(:last-child) {
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+    color: #9E9E9E;
+}
+
+.card-busq-1 label,
+.card-busq-2 label {
+    color: #232323;
+    font-size: 17px;
+    font-family: 'Overpass SemiBold';
+    margin: 20px 2px;
+}
+
+.card-busq-1 select,
+.card-busq-2 select {
+    font-size: 17px;
+    font-family: 'Overpass-Reg';
+    color: #232323;
+}
+
+.card-busq-1 select.selectmed {
+    font-size: 17px;
+    font-family: 'Overpass-Reg';
+    color: #E1E1E1;
+}
+
+.card-busq-1 label.text-check {
+    color: #232323;
+    font-size: 15px !important;
+    font-family: 'Overpass-Reg';
+}
+
+.card-busq-1 label.form-check-label {
+    color: #232323;
+    font-size: 17px;
+    font-family: 'Overpass-Reg';
+}
+
+.card-busq-2 {
+    margin: 20px 2px;
+    padding: 0 30px;
+}
+
+.cant-baños {
+    display: inline-flex;
+    border: 1px solid #9E9E9E;
+    /* margin: 0 15px; */
+    height: 54px;
+    justify-content: center;
+    align-items: center;
+    width: 380px;
+    border-radius: 10px;
+}
+
+.cant-baños .col {
+    border-right: 1px solid #9E9E9E;
+}
+
+.cant-baños .col:last-child {
+    border-right: none;
+}
+
+.cant-estac {
+    display: inline-flex;
+    border: 1px solid #9E9E9E;
+    /* margin: 0 15px; */
+    height: 54px;
+    justify-content: center;
+    align-items: center;
+    width: 380px;
+    border-radius: 10px;
+}
+
+.cant-estac .col {
+    border-right: 1px solid #9E9E9E;
+}
+
+.cant-estac .col:last-child {
+    border-right: none;
+}
+
+.content-busq h3 {
+    color: #000000;
+    font-size: 20px;
+    font-family: 'Overpass-Reg';
+    margin-top: -10px;
+}
+
+.filtros-but {
+    /* display: -webkit-inline-box; */
+    display: flex;
+}
+
+.filtros-but p {
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+    color: #000000;
+    text-align: end;
+    padding: 8px 20px;
+}
+
+.filtros-but button {
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+    color: #000000;
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+    margin: 0 8px 0 -4px;
+}
+
+.filtros-but select {
+    width: 154px;
+    height: 46px;
+    background-color: #E7E7E7;
+}
+
+
+/* PAGE DETALLE DE VIVIENDA */
+
+.foot-destacados {
+    width: 100%;
+    /* height: 500px; */
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 50px 250px;
+    margin-bottom: 20px;
+    color: #232323;
+}
+
+.fila-img {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-end;
+    color: #fff;
+    position: absolute;
+    margin-top: -65px !important;
+    margin: auto;
+    padding: 0 150px;
+}
+
+.fila-botones div {
+    padding: 0 5px;
+}
+
+
+/* .img-det-1 {
+    width: 100%;
+    height: 279px;
+}
+
+.img-det-2 {
+    width: 100%;
+    height: 291px;
+}
+
+.img-det-3 {
+    height: 100%;
+    width: 100%;
+} */
+
+.img-det-1 {
+    width: calc(125% - 2rem * 2) !important;
+    height: 350px;
+    object-fit: fill;
+}
+
+.img-det-2 {
+    width: calc(200% - 2rem * 2) !important;
+    height: 350px;
+    object-fit: fill;
+}
+
+.img-det-3 {
+    width: calc(106% - 2rem * 2) !important;
+    height: 700px;
+    object-fit: fill;
+}
+
+.img-modal1 {
+    width: calc(110% - 2rem * 2) !important;
+    height: 308px !important;
+    object-fit: fill;
+}
+
+.img-modal2 {
+    width: calc(155% - 2rem * 2) !important;
+    height: 100px !important;
+    object-fit: fill;
+}
+
+.img-modal3 {
+    width: calc(140% - 2rem * 2) !important;
+    height: 100px !important;
+    object-fit: fill;
+}
+
+.img-modal4 {
+    width: calc(130% - 2rem * 2) !important;
+    height: 200px !important;
+    object-fit: fill;
+}
+
+.etiquetas-viv span {
+    padding: 10px 20px;
+    margin: 0 5px;
+    color: #9E9E9E;
+    font-family: 'Overpass-Reg';
+    font-size: 18px;
+    text-align: left;
+    background-color: #F7F7F7;
+}
+
+.section-vivienda h2 {
+    font-size: 35px;
+    font-family: 'Overpass-Bold';
+    color: #000000;
+}
+
+.section-vivienda p {
+    font-size: 20px;
+    font-family: 'Segoe UI';
+    color: #707070;
+    margin: 20px 0;
+}
+
+.section-vivienda p.ubic {
+    font-size: 20px;
+    font-family: 'Segoe UI';
+    color: #707070;
+    margin-top: -5px;
+    margin-left: 37px;
+}
+
+.section-vivienda h4 {
+    font-size: 25px;
+    font-family: 'Overpass-Bold';
+    color: #000000;
+}
+
+.section-vivienda p.title {
+    font-size: 17px;
+    font-family: 'Overpass-Reg';
+    color: #232323;
+}
+
+.section-vivienda p.subtitle {
+    font-size: 18px;
+    font-family: 'Overpass-Bold';
+    color: #232323;
+    margin-top: -15px;
+}
+
+.section-vivienda p.description,
+.section-vivienda p.features {
+    font-size: 18px;
+    font-family: 'Overpass-Reg';
+    color: #232323;
+    text-align: left;
+}
+
+.section-vivienda img.img-det-vivienda {
+    width: 33px;
+    height: 32px;
+    align-self: center;
+}
+
+.foot-destacados h2 {
+    font-size: 25px;
+    font-family: 'Overpass-Bold';
+    color: #000000;
+}
+
+#accordionExample .card {
+    border: none;
+}
+
+#accordionExample button {
+    background: #F7F7F7;
+    color: #9E9E9E;
+    width: 156px;
+    height: 41px;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+    display: flex;
+}
+
+#accordionExample button:hover {
+    text-decoration: none;
+}
+
+#accordionExample .card-header {
+    padding: .75rem 1.25rem;
+    margin-bottom: 0;
+    background-color: white;
+    border-bottom: none;
+}
+
+.form-detalle-viv-mob {
+    padding-top: 20px;
+    width: 375px;
+    height: 100%;
+}
+
+.btn-anuncia {
+    margin-left: auto;
+    color: white;
+    background-color: #232323;
+    width: 208px;
+    height: 36px;
+    margin-top: -40px;
+    margin-bottom: 30px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    display: flex;
+}
+
+.btn-anuncia h4.anuncia {
+    color: white;
+    font-size: 14px;
+    font-family: 'Overpass-Bold';
+}
+
+.form-detalle-viv h3 {
+    font-size: 24px;
+    font-family: 'Overpass ExtraBold';
+    color: #232323
+}
+
+.form-detalle-viv p {
+    font-size: 20px;
+    font-family: 'Overpass-Reg';
+    color: #232323
+}
+
+.form-detalle-viv p.mant {
+    font-size: 20px;
+    font-family: 'Overpass-Reg';
+    color: #9E9E9E
+}
+
+.form-detalle-viv h5 {
+    font-size: 20px;
+    font-family: 'Overpass-Reg';
+    color: #232323
+}
+
+.form-detalle-viv h4 {
+    font-size: 22px;
+    font-family: 'Overpass-Bold';
+    color: #232323
+}
+
+.text-term2 {
+    text-align: justify;
+    color: #232323;
+    font-family: 'Overpass-Reg';
+    font-size: 18px;
+    margin-left: 5px;
+}
+
+.precios {
+    background-color: #F7F7F7;
+    padding: 10px 30px;
+    display: flex;
+    zoom: 0.8;
+    margin-bottom: 30px;
+}
+
+.precios-mob {
+    /* background-color: #F7F7F7; */
+    padding: 10px;
+    display: flex;
+    zoom: 0.8;
+    margin-bottom: 30px;
+}
+
+.form-detalle-viv {
+    border-left: 1px solid #F7F7F7;
+}
+
+.form-detalle-viv button {
+    width: 455px;
+    height: 55px;
+}
+
+.form-detalle-viv small {
+    font-size: 16px;
+    font-family: 'Overpass-Reg';
+    color: #232323;
+}
+
+.form-detalle-viv b {
+    font-size: 16px;
+    font-family: 'Overpass-Bold';
+    color: #232323;
+}
+
+#exampleModal2 .modal-content .modal-header .nav-tabs .nav-link {
+    border: 1px solid transparent;
+    border-top-left-radius: .25rem;
+    border-top-right-radius: .25rem;
+    color: #232323;
+    font-size: 20px;
+    font-family: 'Overpass-Bold';
+}
+
+#exampleModal2 .modal-content .modal-header p {
+    font-size: 18px;
+    font-family: 'Overpass-Bold';
+    color: #232323;
+    align-self: center;
+}
+
+#exampleModal2 .modal-content .modal-header a.boton-card {
+    width: 164px;
+    height: 51px;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    text-align: center;
+}
+
+@media (max-width: 576px) {
+    .img-logo {
+        margin-left: -10px;
+        width: 110px;
+        height: 100%;
+    }
+    /* PAGE HOME */
+    .telephone {
+        color: #fff;
+        margin-left: -50px !important;
+        font-size: 12px !important;
+        font-family: 'Overpass-Reg';
+        padding: 18px !important;
+    }
+    .icono-phone {
+        margin-right: 6px !important;
+        font-size: 12px !important;
+    }
+    .margen-phone {
+        margin-right: -25px !important;
+    }
+    .btn-venta {
+        display: block;
+        width: 136px;
+        height: 45px;
+    }
+    .btn-alquiler {
+        display: block;
+        width: 136px;
+        height: 45px;
+    }
+    .card-head h2 {
+        opacity: 1;
+        font-size: 24px;
+        font-family: 'Overpass-Reg';
+    }
+    .card-head h2 b {
+        opacity: 1;
+        font-size: 24px;
+        font-family: 'Overpass-Bold';
+    }
+    .input-search {
+        background-image: url(../images/icon-search.svg);
+        background-position: 98% !important;
+        background-repeat: no-repeat;
+    }
+    .card-but {
+        display: flex;
+        margin-bottom: 20px;
+        justify-content: center;
+    }
+    .card-title {
+        font-size: 20px;
+        font-family: 'Overpass ExtraBold';
+        display: block;
+    }
+    .card-title p {
+        font-size: 18px;
+        font-family: 'Overpass-Reg';
+        display: contents;
+        margin-left: 15px;
+    }
+    .card-info {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr) !important;
+        gap: 25px;
+        margin: 70px 0;
+    }
+    .help {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+        justify-content: flex-end;
+        padding: 40px 20px;
+        margin-top: 100px;
+        padding-bottom: 50px;
+    }
+    .boton-help {
+        cursor: pointer;
+        display: inline-block;
+        border: 0;
+        font-weight: bold;
+        padding: 10px 25px;
+        background: #fff;
+        color: #232323;
+        border: 1px solid #fff;
+        border-radius: 10px;
+        font-size: 14px;
+        font-family: 'Overpass-Reg';
+    }
+    .boton-help img {
+        width: 23px;
+        height: 23px;
+        margin-left: 5px;
+    }
+    .busquedainfo-blog .input-group>.custom-select:not(:last-child),
+    .input-group>.form-control:not(:last-child) {
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+        font-size: 16px;
+        font-family: 'Overpass-Reg';
+        color: #9E9E9E;
+    }
+    .destacados h2 {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 20px !important;
+        font-family: 'Overpass-Reg';
+        display: flex;
+    }
+    .destacados h2 b {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 20px !important;
+        font-family: 'Overpass-Bold';
+        margin-left: 5px;
+    }
+    .destacados .boton {
+        font-size: 16px;
+        font-family: 'Overpass-Reg';
+    }
+    .busq {
+        width: 347px;
+        height: 53px;
+        border-radius: 10px;
+    }
+    .card-text {
+        font-size: 16px;
+        font-family: 'Overpass-Bold';
+        color: #C6C6C6;
+    }
+    .card-text-two {
+        font-size: 20px;
+        font-family: 'Overpass SemiBold';
+        color: #232323;
+        margin-top: -11px;
+    }
+    .card-text-tree {
+        font-size: 12px;
+        font-family: 'Overpass-Reg';
+        color: #232323;
+        margin-top: -15px;
+    }
+    .card-footer {
+        display: flex;
+        justify-content: center;
+    }
+    .valoremos h2 {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 20px;
+        font-family: 'Overpass-Reg';
+    }
+    .valoremos h2 b {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 20px;
+        font-family: 'Overpass-Bold';
+    }
+    .valoremos p {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 16px;
+        font-family: 'Overpass-Reg';
+    }
+    .card-prop {
+        width: 100% !important;
+        border-radius: 10px;
+        background-color: gray;
+        padding: 40px 20px;
+        margin-top: 50px;
+    }
+    .btn-form-val {
+        display: flex;
+        width: 100%;
+        padding: 10px;
+        justify-content: center;
+    }
+    .rec-noticias {
+        margin-top: -40px;
+    }
+    .rec-noticias h2 {
+        letter-spacing: 0px;
+        color: #fff;
+        font-size: 18px;
+        font-family: 'Overpass-Bold';
+        margin-top: 120px;
+    }
+    .form-contact h2 {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #ffffff;
+        font-size: 20px;
+        font-family: 'Overpass-Bold';
+        text-align: start;
+        margin-bottom: 30px;
+    }
+    .form-contact p {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 14px;
+        font-family: 'Overpass-Reg';
+        text-align: start;
+    }
+    .text-term {
+        text-align: justify;
+        color: #ffffff;
+        font-family: 'Overpass-Reg';
+        font-size: 14px;
+        margin-left: 15px;
+    }
+    .info-contact h2 {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #fff;
+        font-size: 20px;
+        font-family: 'Overpass-Reg';
+        text-align: start;
+    }
+    .info-contact h2 b {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #fff;
+        font-size: 20px;
+        font-family: 'Overpass-Bold';
+        text-align: start;
+    }
+    .info-contact a img.logof {
+        width: 267px;
+        height: 40px;
+    }
+    .busqueda-dest {
+        width: 100%;
+        /* height: 500px; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: start;
+        justify-content: center;
+        padding: 50px 0px !important;
+        margin-bottom: 20px;
+        color: #232323;
+    }
+    .favoritos {
+        width: 100%;
+        /* height: 500px; */
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: start;
+        justify-content: flex-start;
+        padding: 0px 20px !important;
+        margin-bottom: 20px;
+        color: #232323;
+    }
+    .contact-gallery {
+        width: 100%;
+        /* display: flex; */
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        justify-content: flex-start;
+        padding: 0 40px 40px !important;
+        color: #000000;
+    }
+    .footer-home {
+        font-size: 14px;
+        font-family: 'Overpass-Reg';
+        margin-top: 50px;
+    }
+    .contacto {
+        margin-top: 0px;
+        margin-bottom: -100px;
+        padding: 20px;
+    }
+    .card-contacto {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 45px;
+    }
+    .form-contact button {
+        width: 100%;
+        background-color: #232323;
+        font-family: 'Overpass-Reg';
+    }
+    .card-noticias .form-group .form-control {
+        border-radius: 10px;
+        color: #232323;
+        font-family: 'Overpass SemiBold';
+        height: 50px;
+        width: 350px;
+    }
+    /* PAGE BLOG*/
+    .card-blog-head h2 {
+        font-size: 30px;
+        font-family: 'Overpass-Reg';
+    }
+    .card-blog-head b {
+        font-size: 30px;
+        font-family: 'Overpass-Bold';
+    }
+    .card-blog-head p {
+        font-size: 20px !important;
+        font-family: 'Overpass-Bold';
+        margin-top: 16px;
+    }
+    .card-blog-head small {
+        font-size: 10px !important;
+        font-family: 'Overpass-Bold';
+        margin-top: 20px;
+    }
+    .card-blog-head span {
+        margin-top: 10px;
+        color: #9E9E9E;
+        padding: 5px 15px;
+        font-family: 'Overpass Light';
+        font-size: 13px;
+    }
+    .busquedasearch-blog {
+        display: none;
+    }
+    .cardbusqueda-blog {
+        display: block;
+    }
+    .info-badge-xs {
+        padding: 165px 10px !important;
+    }
+    .info-badge span {
+        margin: 0 0 0 10px;
+        padding: 10px 20px;
+        color: #9E9E9E;
+        font-family: 'Overpass Light';
+        font-size: 14px;
+        margin: 0 0 0 10px;
+        background: #F7F7F7;
+    }
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr) !important;
+        gap: 25px;
+    }
+    .footer-grid img.img-logof {
+        width: 371px;
+        height: 52px;
+    }
+    .cat h2,
+    .etiq h2 {
+        color: #E1E1E1;
+        font-family: 'Overpass-Bold';
+        font-size: 17px;
+        margin-top: 20px;
+    }
+    .tit-det p {
+        font-size: 16px;
+        font-family: 'Overpass-Bold';
+        color: #000000;
+        text-align: justify;
+    }
+    .tit-det small {
+        font-size: 14px;
+        font-family: 'Overpass Light';
+        margin-top: 2px;
+        color: #232323 !important;
+    }
+    .info-det h2 {
+        font-size: 20px;
+        font-family: 'Overpass-Bold';
+        color: #000000;
+    }
+    .info-det q {
+        font-size: 16px;
+        font-family: 'Overpass-Bold';
+        color: #000000;
+        text-align: left;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        padding: 0 40px;
+        border-left: 2px solid #232323;
+    }
+    .info-coment p {
+        display: flex;
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #232323;
+        font-size: 16px;
+        font-family: 'Overpass-Bold';
+        text-align: start;
+        margin: 0px 20px;
+    }
+    .info-coment small {
+        font-size: 14px;
+        font-family: 'Overpass Light';
+        margin-top: 5px;
+        color: #9E9E9E;
+        margin: 0px 20px;
+    }
+    .info-det span {
+        margin: 0 0 0 10px;
+        padding: 10px 20px;
+        color: #9E9E9E;
+        font-family: 'Overpass-Bold';
+        border-radius: 10px !important;
+        font-size: 14px;
+        background-color: #F7F7F7;
+    }
+    .comentarios p {
+        margin-bottom: 20px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 20px;
+        font-family: 'Overpass-Bold';
+        text-align: start;
+    }
+    .info-coment p {
+        display: flex;
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #232323;
+        font-size: 16px !important;
+        font-family: 'Overpass-Bold';
+        text-align: start;
+        margin: 0 20px;
+        display: flex;
+    }
+    .comment p {
+        display: flex;
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 15px !important;
+        font-family: 'Overpass SemiBold';
+        text-align: justify;
+        padding: 25px 0;
+    }
+    /* PAGE EMPRESA */
+    .empresa p {
+        text-align: justify;
+        font-size: 16px;
+        padding: 40px 0 !important;
+        font-family: 'Overpass-Reg';
+        color: #000000;
+    }
+    .ccoment {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr) !important;
+        gap: 25px;
+    }
+    .empresa h6 {
+        text-align: center;
+        font-size: 16px;
+        font-family: 'Overpass-Reg';
+        color: #000000;
+    }
+    .empresa img.logo-emp {
+        margin: 20px 0 0 20px;
+        width: 248px;
+        height: 34px;
+    }
+    .img-head-emṕ {
+        width: 100%;
+        height: 191px !important;
+        display: flex;
+    }
+    .elegirnos h2 {
+        font-size: 18px;
+        color: #000000;
+        font-family: 'Overpass-Bold';
+    }
+    .elegirnos p {
+        font-size: 14px;
+        color: #000000;
+        font-family: 'Overpass-Reg';
+    }
+    .comenta-cli h2 {
+        font-size: 18px;
+        color: #000000;
+        font-family: 'Overpass-Bold';
+        text-align: left;
+    }
+    .comenta-cli p {
+        font-size: 14px;
+        color: #000000;
+        font-family: 'Overpass-Reg';
+        text-align: left;
+    }
+    .info-iverblog h2 {
+        font-size: 30px;
+        font-family: 'Overpass Light';
+    }
+    .info-iverblog b {
+        font-size: 30px;
+        font-family: 'Overpass ExtraBold';
+    }
+    .info-iverblog p {
+        font-size: 14px;
+        font-family: 'Overpass-Bold';
+        margin-top: 16px;
+    }
+    /* PAGE FAVORITOS */
+    .head-fav h2 {
+        font-size: 22px;
+        font-family: 'Overpass-Bold';
+    }
+    .card-fav .card-body b {
+        display: flex;
+        font-size: 16px;
+        font-family: 'Overpass-Bold';
+        margin-right: 10px;
+    }
+    .card-fav .card-body h4 {
+        display: flex;
+        font-size: 16px;
+        font-family: 'Overpass-Reg';
+        margin-right: 10px;
+    }
+    .card-fav .card-body p.text-head {
+        font-size: 12px;
+        font-family: 'Overpass-Reg';
+        margin-left: auto;
+        color: #C6C6C6 !important;
+        padding-top: 0;
+    }
+    .card-fav .card-body h5 {
+        font-size: 18px;
+        font-family: 'Overpass-Bold';
+        color: #232323;
+        margin-top: 10px;
+    }
+    .card-fav .card-body p.dir {
+        font-size: 16px;
+        font-family: 'Overpass-Bold';
+        color: #C6C6C6;
+        margin-right: auto;
+        margin-top: 7px;
+    }
+    /* PAGE DESTACADOS */
+    .grid-cards {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr) !important;
+        gap: 15px;
+    }
+    .filtros-but select {
+        background-color: #E7E7E7;
+        font-size: 14px;
+        width: 112px;
+        height: 34px;
+    }
+    .content-busq h3 {
+        color: #000000;
+        font-size: 18px;
+        font-family: 'Overpass-Reg';
+        margin-top: -10px;
+    }
+    .filtros-but p {
+        font-size: 14px;
+        font-family: 'Overpass-Reg';
+        color: #000000;
+        text-align: end;
+        padding: 0 20px;
+    }
+    /* PAGE DETALLE DE VIVIENDA */
+    .img-det-1 {
+        width: 468px !important;
+        height: 279px !important;
+    }
+    .img-det-2 {
+        width: 468px !important;
+        height: 291px !important;
+    }
+    .img-det-3 {
+        height: 569px !important;
+        width: 468px !important;
+    }
+    /* .img-det-1 {
+        width: calc(117% - 2rem * 2) !important;
+        height: auto !important;
+        object-fit: fill;
+    }
+    .img-det-2 {
+        width: calc(121% - 2rem * 2) !important;
+        height: auto !important;
+        object-fit: fill;
+    }
+    .img-det-3 {
+        width: calc(117% - 2rem * 2) !important;
+        height: auto !important;
+        object-fit: fill;
+    } */
+    .img-modal1 {
+        width: calc(120% - 2rem * 2) !important;
+        height: auto !important;
+        object-fit: fill;
+        margin-bottom: 8px;
+    }
+    .img-modal2 {
+        width: calc(120% - 2rem * 2) !important;
+        height: auto !important;
+        object-fit: fill;
+        margin-bottom: 8px;
+    }
+    .img-modal3 {
+        width: calc(120% - 2rem * 2) !important;
+        height: auto !important;
+        object-fit: fill;
+    }
+    .img-modal4 {
+        width: calc(130% - 2rem * 2) !important;
+        height: 200px !important;
+        object-fit: fill;
+    }
+    .fila-img {
+        padding: 0 20px;
+    }
+    .fila-img2 {
+        margin-top: 80px;
+        padding: 0 15px;
+    }
+    .form-detalle-viv,
+    .info-detalle-viv {
+        padding: 0px 40px
+    }
+    .lista-head {
+        zoom: 0.7 !important;
+    }
+    .etiquetas-viv {
+        zoom: 0.6;
+    }
+    #exampleModal2 .modal-content .modal-header a.boton-card {
+        width: 135px;
+        height: 46px;
+    }
+    #exampleModal2 .modal-content .modal-header .nav-tabs .nav-link {
+        font-size: 16px;
+        font-family: 'Overpass-Bold';
+    }
+    .section-vivienda h2 {
+        font-size: 22px;
+        font-family: 'Overpass-Bold';
+        color: #000000;
+    }
+    .section-vivienda p {
+        font-size: 14px;
+        font-family: 'Segoe UI';
+        color: #707070;
+        margin: 20px 0;
+    }
+    .section-vivienda h4 {
+        font-size: 20px;
+        font-family: 'Overpass-Bold';
+        color: #000000;
+    }
+    .section-vivienda p.title {
+        font-size: 14px;
+        font-family: 'Overpass-Reg';
+        color: #232323;
+    }
+    .section-vivienda p.subtitle {
+        font-size: 16px;
+        font-family: 'Overpass-Bold';
+        color: #232323;
+        margin-top: -15px;
+    }
+    .section-vivienda img.img-det-vivienda {
+        width: 28px;
+        height: 26px;
+        align-self: center;
+    }
+    .section-vivienda p.description,
+    .section-vivienda p.features {
+        font-size: 16px;
+        font-family: 'Overpass-Reg';
+        color: #232323;
+        text-align: left;
+    }
+    .section-vivienda p.ubic {
+        font-size: 16px;
+        font-family: 'Overpass Light';
+        color: #707070;
+        margin-top: -5px;
+        margin-left: 37px;
+    }
+    .section-vivienda a.buttons-card {
+        width: 164px;
+        height: 51px;
+        margin: auto;
+    }
+    .imgart-card {
+        width: 100%;
+        height: 266px;
+    }
+    .row-info {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr) !important;
+        zoom: 0.9;
+    }
+    .det-info {
+        margin: 0;
+        zoom: 1.5;
+    }
+}
+
+@media (max-width: 768px) {
+    /* PAGE HOME */
+    .btn-venta {
+        display: block;
+        width: 136px;
+        height: 45px;
+    }
+    .btn-alquiler {
+        display: block;
+        width: 136px;
+        height: 45px;
+        margin-right: auto;
+    }
+    .card-but {
+        display: flex;
+        margin-bottom: 20px;
+        justify-content: center;
+    }
+    .navbar .nav-item .nav-link:hover {
+        color: #fff;
+        /* border-bottom: 1px solid white; */
+    }
+    .card-title {
+        font-size: 20px;
+        font-family: 'Overpass ExtraBold';
+        display: block;
+    }
+    .card-title p {
+        font-size: 18px;
+        font-family: 'Overpass-Reg';
+        display: contents;
+        margin-left: 15px;
+    }
+    .card-info {
+        /* padding: 50px; */
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 25px;
+        margin: 70px 0;
+    }
+    .busquedainfo-blog .input-group>.custom-select:not(:last-child),
+    .input-group>.form-control:not(:last-child) {
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+        font-size: 16px;
+        font-family: 'Overpass-Reg';
+        color: #9E9E9E;
+    }
+    .destacados h2 {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 22px;
+        font-family: 'Overpass-Reg';
+        display: flex;
+    }
+    .destacados h2 b {
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #000000;
+        font-size: 22px;
+        font-family: 'Overpass-Bold';
+        margin-left: 5px;
+    }
+    .help {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+        justify-content: flex-end;
+        padding: 40px 20px;
+        margin-top: 100px;
+        padding-bottom: 50px;
+    }
+    .card-footer {
+        display: flex;
+        justify-content: center;
+    }
+    .btn-form-val {
+        display: flex;
+        width: 100%;
+        padding: 10px;
+        justify-content: center;
+    }
+    .card-noticias {
+        width: 100% !important;
+        border-radius: 10px;
+        background-color: transparent;
+        padding: 10px;
+    }
+    .rec-noticias {
+        margin-top: -40px !important;
+    }
+    .contacto {
+        margin-top: 0px !important;
+    }
+    .card-contacto {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 45px;
+    }
+    .form-contact button {
+        width: 100%;
+        background-color: #232323;
+        font-family: 'Overpass-Reg';
+    }
+    /* PAGE BLOG */
+    .blog {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center !important;
+        text-align: center;
+        justify-content: center;
+        padding-bottom: 50px;
+        margin-bottom: 20px;
+        color: #fff;
+        background: url(../images/bgblog1.png) no-repeat center center/cover;
+        padding: 50px;
+    }
+    .card-blog-head p {
+        font-size: 14px;
+        font-family: 'Overpass-Bold';
+        margin-top: 18px;
+    }
+    .card-blog-head small {
+        font-size: 11px;
+        font-family: 'Overpass-Bold';
+        margin-top: 20px;
+    }
+    .busquedasearch-blog {
+        display: none;
+    }
+    .cardbusqueda-blog {
+        display: block;
+    }
+    .info-badge-md {
+        padding: 110px 20px;
+    }
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr) !important;
+        gap: 25px;
+    }
+    .info-coment p {
+        display: flex;
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: #232323;
+        font-size: 14px;
+        font-family: 'Overpass-Bold';
+        text-align: start;
+        margin: 0 20px;
+        display: flex;
+    }
+    .info-coment small {
+        font-size: 8px;
+        font-family: 'Overpass-Bold';
+        margin-top: 15px;
+        color: gray;
+        margin: 0 20px;
+        display: flex;
+    }
+    .comment p {
+        display: flex;
+        margin-bottom: 10px;
+        letter-spacing: 0px;
+        color: gray;
+        font-size: 15px;
+        font-family: 'Overpass SemiBold';
+        text-align: justify;
+        padding: 30px 0;
+    }
+    .bordright {
+        border-right: none;
+    }
+    /* PAGE EMPRESA */
+    .empresa p {
+        text-align: center;
+        font-size: 16px;
+        padding: 50px;
+        font-family: 'Overpass-Reg';
+        color: #000000;
+    }
+    .img-head-emṕ {
+        width: 100%;
+        height: 380px;
+        display: flex;
+    }
+    .lista-head {
+        zoom: 0.8;
+    }
+    /* PAGE DETALLE DE VIVIENDA */
+    .img-det-1 {
+        width: 450px;
+        height: 279px;
+    }
+    .img-det-2 {
+        width: 450px;
+        height: 291px;
+    }
+    .img-det-3 {
+        height: 100%;
+        width: 450px;
+    }
+}
+
+@media (max-width: 992px) {
+    /* PAGE HOME */
+    .listaDer {
+        display: none;
+    }
+    .card-search {
+        width: 100% !important;
+        border-radius: 10px;
+    }
+    .card-title {
+        font-size: 20px;
+        font-family: 'Overpass ExtraBold';
+        display: block;
+    }
+    .card-title p {
+        font-size: 18px;
+        font-family: 'Overpass-Reg';
+        display: contents;
+        margin-left: 15px;
+    }
+    .card-info {
+        /* padding: 50px; */
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .help {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        text-align: center;
+        justify-content: flex-end;
+        padding: 40px 20px;
+        margin-top: 100px;
+        padding-bottom: 50px;
+    }
+    .btn-form-val {
+        display: flex;
+        width: 100%;
+        padding: 10px;
+        justify-content: center;
+    }
+    .card-noticias {
+        width: 100% !important;
+        border-radius: 10px;
+        background-color: transparent;
+        padding: 10px;
+    }
+    .rec-noticias {
+        margin-top: -90px;
+    }
+    .contacto {
+        margin-top: 0px;
+    }
+    /* PAGE BLOG */
+    .blog {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center !important;
+        text-align: center;
+        justify-content: center;
+        padding-bottom: 50px;
+        margin-bottom: 20px;
+        color: #fff;
+        background: url(../images/bgblog1.png) no-repeat center center/cover;
+        padding: 50px;
+    }
+    .busquedasearch-blog {
+        display: none;
+    }
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+    .cardbusqueda-blog {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0px;
+        margin-bottom: 50px;
+    }
+    .info-badge-lg {
+        padding: 115px 0;
+    }
+    .card-art img.imgcard {
+        width: 90px;
+        justify-content: center;
+        display: flex;
+    }
+    .card-art p.card-text-art {
+        font-size: 7px;
+        font-family: 'Overpass-Bold';
+        color: #232323;
+        padding: 5px 20px;
+        text-align: start;
+        justify-content: center;
+    }
+    .etiq div.etiquetas {
+        display: inline-block;
+    }
+    .links-share {
+        display: inline-block;
+        position: relative;
+        top: 0;
+        margin-top: -68px;
+        background: #F7F7F7;
+        padding: 10px 15px;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        margin-left: 40px;
+    }
+    /* .img-det-3 {
+        height: 569px;
+        width: 635px !important;
+    } */
+    .row-info {
+        zoom: 0.80;
+    }
+}
+
+@media (max-width: 1200px) {
+    .navbar .nav-item .nav-link {
+        color: #fff;
+        margin-left: 12px;
+        font-size: 17px;
+        font-family: 'Overpass-Reg';
+    }
+    .card-articles {
+        width: 100%;
+        height: 100%;
+        display: inline-block;
+    }
+    .card-art {
+        margin-bottom: 30px;
+        margin-top: -10px;
+        padding-right: 30px;
+    }
+    .card-art p.card-text-art {
+        font-size: 10px;
+        font-family: 'Overpass-Bold';
+        color: #232323;
+        padding: 9px 20px;
+        text-align: start;
+        justify-content: center;
+    }
+    .info-badge-xl {
+        padding: 95px 0;
+    }
+    .etiq div.etiquetas {
+        display: inline-block;
+    }
+    .img-head-emṕ {
+        width: 100%;
+        height: 380px;
+        display: flex;
+    }
+    /* .img-det-3 {
+        height: 569px;
+        width: 1270px;
+    } */
+    .busqueda-dest {
+        width: 100%;
+        /* height: 500px; */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: start;
+        justify-content: center;
+        padding: 50px 30px;
+        margin-bottom: 20px;
+        color: #232323;
+    }
+    /* .img-modal1 {
+        width: calc(110% - 2rem * 2) !important;
+        height: 270px !important;
+        object-fit: cover;
+    }
+    .img-modal2 {
+        width: calc(200% - 2rem * 2) !important;
+        height: 100px !important;
+        object-fit: cover;
+    }
+    .img-modal3 {
+        width: calc(200% - 2rem * 2) !important;
+        height: 100px !important;
+        object-fit: cover;
+    }
+    .img-modal4 {
+        width: calc(155% - 2rem * 2) !important;
+        height: 162px !important;
+        object-fit: cover;
+    } */
+    .row-info {
+        zoom: 0.7;
+    }
+}
+
+@media (max-width: 1600px) {
+    .card-articles {
+        width: 100%;
+        height: 100%;
+        display: inline-block;
+    }
+    /* .img-det-3 {
+        height: 569px;
+        width: 1328px;
+    } */
+}

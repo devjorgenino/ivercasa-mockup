@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IverCasa</title>
+    <!-- Importación de archivos CSS -->
+    <!-- Normalize CSS -->
+    <link rel="stylesheet" href="./assets/css/normalize.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap-select.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap-grid.min.css">
+
+    <!-- Font Awesome -->
+    <link href="./assets/fontawesome/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+
+<body>
+
+    <div class="page-wrap">
+
+        <!-- Header -->
+        <header class="header-blog">
+
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg flex-nowrap">
+                <button class="navbar-toggler" type="button" data-toggle="modal" data-target="#sidebarModal"> 
+                    <i class="fas fa-bars menu-bar navbar-toggler-icon"></i>
+                </button>
+                <div class="contenedor d-flex justify-content-between">
+                    <a class="navbar-brand" href="home.php">
+                        <img src="./assets/images/Logo.svg" class="img-logo img-fluid" alt="Company Logo">
+                    </a>
+                    <ul class="navbar-nav mr-auto flex-row listaDer">
+                        <li class="nav-item px-2">
+                            <a class="nav-link" href="empresa.html">Empresa</a>
+                        </li>
+                        <li class="nav-item px-2">
+                            <a class="nav-link" href="blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item px-2">
+                            <a class="nav-link" href="favoritos.html">Favoritos</a>
+                        </li>
+                        <li class="nav-item px-2">
+                            <a class="nav-link" href="#">Contáctenos</a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav info-phone ml-auto margen-phone">
+                        <li class="nav-item">
+                            <a class="nav-link ṕhone telephone" href="#"><i class="fas fa-phone-alt icono-phone "></i>958 535 455</a>
+                        </li>
+                        <!-- <li class="nav-item">
+                            <a class="btn btn-light my-2 mx-3 my-sm-0 btn-language" type="button">
+                                <img src="./assets/images/espanol.png" class="nav-brand-right" alt="Ivercasa Language">
+                            </a>
+                        </li> -->
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- Sidebar -->
+            <div class="container-fluid">
+                <div class="modal left fade menu" id="sidebarModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog position-fixed m-auto" role="document">
+                        <div class="modal-content h-100">
+                            <div class="modal-body p-3">
+                                <div class="modal-footer">
+                                    <a type="a" class="btn btn-light btn-close" data-dismiss="modal"> <i class="fas fa-times"></i></a>
+                                </div>
+                                <div class="nav flex-column sidebar">
+                                    <a href="home.php" class="nav-item nav-link">
+                                        <img src="./assets/images/Logo-mobile.svg" class="d-flex justify-content-center m-auto py-5" alt="Company Logo">
+                                    </a>
+                                    <a href="empresa.html" class="nav-item nav-link">Empresa</a>
+                                    <a href="blog.html" class="nav-item nav-link">Blog</a>
+                                    <a href="favoritos.html" class="nav-item nav-link">Favoritos</a>
+                                    <a href="#" class="nav-item nav-link">Contáctenos</a>
+                                    <div class="row px-5 py-5">
+                                        <a href="#" class="nav-item nav-link"><img src="./assets/images/ig-mobile.svg"></a>
+                                        <a href="#" class="nav-item nav-link"><img src="./assets/images/fb-mobile.svg"></a>
+                                        <a href="#" class="nav-item nav-link"><img src="./assets/images/tw-mobile.svg"></a>
+                                    </div>
+                                    <div class="row justify-content-center py-3">
+                                        <p class="terminos">Términos y Condiciones de Uso</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Header -->
+            <div class="blog-detalle container-fluid"></div>
+
+        </header>
+
+        <!-- Búsqueda -->
+        <section class="contenedor mt-0 mb-5 pt-5 pb-5">
+            <div class="row">
+                <div class="col-lg-4 col-md-4 col-sm-12 bordright">
+                    <div class="d-sm-block">
+                        <form>
+                            <div class="form-group input-group mb-0">
+                                <input type="text" class="form-control" placeholder="Búsqueda Articulo" aria-describedby="basic-addon2">
+                                <div class="input-group-append">
+                                    <span class="input-group-text icon-search" id="basic-addon2"><i class="fas fa-search"></i></span>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="d-none d-md-block">
+                        <h2>Artículos Recientes</h2>
+                        <div class="card-art d-flex justify-content-between">
+                            <div class="">
+                                <img src="./assets/images/blog-art1.png" class="img-fluid imgcard d-none d-lg-block" alt="Articulo Destacado">
+                            </div>
+                            <div class="">
+                                <div class="card-art-body d-flex justify-content-between">
+                                    <p class="card-text-art">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro.</p>
+                                    <img src="./assets/images/arrow-next.svg" class="img-fluid ver-art" alt="Arrow Article">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-art d-flex justify-content-between">
+                            <div class="">
+                                <img src="./assets/images/blog-art2.png" class="img-fluid imgcard d-none d-lg-block" alt="Articulo Destacado">
+                            </div>
+                            <div class="">
+                                <div class="card-art-body d-flex justify-content-between">
+                                    <p class="card-text-art">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro.</p>
+                                    <img src="./assets/images/arrow-next.svg" class="img-fluid ver-art" alt="Arrow Article">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-art d-flex justify-content-between">
+                            <div class="">
+                                <img src="./assets/images/blog-art3.png" class="img-fluid imgcard d-none d-lg-block" alt="Articulo Destacado">
+                            </div>
+                            <div class="">
+                                <div class="card-art-body d-flex justify-content-between">
+                                    <p class="card-text-art">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro.</p>
+                                    <img src="./assets/images/arrow-next.svg" class="img-fluid ver-art" alt="Arrow Article">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-art d-flex justify-content-between">
+                            <div class="">
+                                <img src="./assets/images/blog-art4.png" class="img-fluid imgcard d-none d-lg-block" alt="Articulo Destacado">
+                            </div>
+                            <div class="">
+                                <div class="card-art-body d-flex justify-content-between">
+                                    <p class="card-text-art">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro.</p>
+                                    <img src="./assets/images/arrow-next.svg" class="img-fluid ver-art" alt="Arrow Article">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-art d-flex justify-content-between">
+                            <div class="">
+                                <img src="./assets/images/blog-art5.png" class="img-fluid imgcard d-none d-lg-block" alt="Articulo Destacado">
+                            </div>
+                            <div class="">
+                                <div class="card-art-body d-flex justify-content-between">
+                                    <p class="card-text-art">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro.</p>
+                                    <img src="./assets/images/arrow-next.svg" class="img-fluid ver-art" alt="Arrow Article">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-art d-flex justify-content-between">
+                            <div class="">
+                                <img src="./assets/images/blog-art6.png" class="img-fluid imgcard d-none d-lg-block" alt="Articulo Destacado">
+                            </div>
+                            <div class="">
+                                <div class="card-art-body d-flex justify-content-between">
+                                    <p class="card-text-art">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro.</p>
+                                    <img src="./assets/images/arrow-next.svg" class="img-fluid ver-art" alt="Arrow Article">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-art d-flex justify-content-between">
+                            <div class="">
+                                <img src="./assets/images/blog-art7.png" class="img-fluid imgcard d-none d-lg-block" alt="Articulo Destacado">
+                            </div>
+                            <div class="">
+                                <div class="card-art-body d-flex justify-content-between">
+                                    <p class="card-text-art">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro.</p>
+                                    <img src="./assets/images/arrow-next.svg" class="img-fluid ver-art" alt="Arrow Article">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row ml-sm-0">
+                        <div class="col-xs-6 d-sm-block cat mt-md-5 mt-sm-0 pl-3 pl-sm-0 pl-lg-0">
+                            <h2>Categorias</h2>
+                            <div class="mt-md-4 d-none d-md-block">
+                                <p>Salón (13)</p>
+                                <p>Departamento (7)</p>
+                                <p>Arquitectura (5)</p>
+                            </div>
+                        </div>
+                        <div class="col-xs-6 etiq mt-md-5 mt-sm-0 ml-sm-3 ml-md-0 pl-3 pl-sm-0 pl-lg-0">
+                            <h2>Etiquetas</h2>
+                            <div class="d-none d-md-block">
+                                <div class="etiquetas">
+                                    <span class="badge badge-pill badge-light">Interiores</span>
+                                    <span class="badge badge-pill badge-light">Diseño</span>
+                                    <span class="badge badge-pill badge-light">Arquitectura</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-md-4 col-sm-12">
+                    <div class="container-fluid mt-5 mt-sm-2">
+                        <div class="d-flex justify-content-between tit-det">
+                            <p>Departamento</p>
+                            <small class="text-muted">Publicado hace 1hora</small>
+                        </div>
+                        <div class="row info-det mt-2 ml-0">
+                            <h2>
+                                ¿Como se ve una casa de diseñador?
+                            </h2>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus quibusdam quis eos. Animi, maiores eveniet illo nostrum voluptate culpa asperiores consequatur deserunt voluptates numquam pariatur eos sequi! Natus repudiandae doloremque veritatis,
+                                fugiat autem eaque nesciunt! Dicta eaque reprehenderit similique modi quod ipsum harum repellendus, itaque vero sint dolor aut neque saepe tempora nam amet. Ex molestiae vitae explicabo possimus optio quos inventore debitis
+                                aut ipsa facere dolore reiciendis modi neque laborum nisi dolorem dicta id, itaque alias porro minima, pariatur minus qui dolores. Facere repellat iusto, qui sequi quasi blanditiis excepturi ab quod explicabo fugit dignissimos
+                                voluptatum eveniet? Soluta ab sint aspernatur accusantium quod ea maxime error incidunt. Iste ea quidem veniam dignissimos, tenetur enim corrupti, consectetur dolorum autem reiciendis, doloremque architecto? Perspiciatis
+                                necessitatibus consectetur id rem nobis deserunt ullam architecto odio et quibusdam. Animi unde natus tempora porro soluta eaque sapiente aliquid assumenda deserunt, corrupti debitis earum, nobis in!
+                            </p>
+                            <img src="./assets/images/art1.png" class="img-fluid w-100 mt-4" alt="Img Art">
+                            <h2 class="mt-5">
+                                Lorem ipsum dolor sit amet.
+                            </h2>
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus quibusdam quis eos. Animi, maiores eveniet illo nostrum voluptate culpa asperiores consequatur deserunt voluptates numquam pariatur eos sequi! Natus repudiandae doloremque veritatis,
+                                fugiat autem eaque nesciunt! Dicta eaque reprehenderit similique modi quod ipsum harum repellendus, itaque vero sint dolor aut neque saepe tempora nam amet. Ex molestiae vitae explicabo possimus optio quos inventore debitis
+                                aut ipsa facere dolore reiciendis modi neque laborum nisi dolorem dicta id, itaque alias porro minima, pariatur minus qui dolores. Facere repellat iusto, qui sequi quasi blanditiis excepturi ab quod explicabo fugit dignissimos
+                                voluptatum eveniet? Soluta ab sint aspernatur accusantium quod ea maxime error incidunt. Iste ea quidem veniam dignissimos, tenetur enim corrupti, consectetur dolorum autem reiciendis, doloremque architecto? Perspiciatis
+                                necessitatibus consectetur id rem nobis deserunt ullam architecto odio et quibusdam. Animi unde natus tempora porro soluta eaque sapiente aliquid assumenda deserunt, corrupti debitis earum, nobis in!
+                            </p>
+
+                            <q>
+                                Es un hecho establecido desde hace mucho tiempo que el lector de distraerá con el contenido legible de una página cuando mire su diseño
+                            </q>
+
+                            <p>
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus quibusdam quis eos. Animi, maiores eveniet illo nostrum voluptate culpa asperiores consequatur deserunt voluptates numquam pariatur eos sequi! Natus repudiandae doloremque veritatis,
+                                fugiat autem eaque nesciunt! Dicta eaque reprehenderit similique modi quod ipsum harum repellendus, itaque vero sint dolor aut neque saepe tempora nam amet.
+                            </p>
+                            <img src="./assets/images/art8.png" class="img-fluid w-100 mt-4" alt="Img Art">
+                            <div class="row mt-5">
+                                <div>
+                                    <span class="badge badge-pill badge-light">Interiores</span>
+                                    <span class="badge badge-pill badge-light">Diseño</span>
+                                    <span class="badge badge-pill badge-light">Arquitectura</span>
+                                </div>
+                            </div>
+
+                            <!-- Comentarios -->
+                            <div class="comentarios mt-5">
+                                <p>Comentarios</p>
+                                <div class="row info-coment mt-5">
+                                    <div class="col-md-12 col-sm-6">
+                                        <div class="d-flex">
+                                            <img src="./assets/images/foto-perfil-com.svg" class="img-fluid" alt="Perfil Person">
+                                            <div class="pt-3 ">
+                                                <p>Idelfonso Vasquez</p>
+                                                <small>7 de julio de 2020 a las 3:13 pm</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row comment">
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur repellat sunt nulla quis officia. Veritatis officiis aut minus quam earum aliquam laboriosam quia nisi. Recusandae culpa, nostrum necessitatibus
+                                            vitae inventore fuga dignissimos error sed accusamus nemo. Facilis recusandae possimus, reprehenderit optio dicta reiciendis at cum qui, animi cupiditate consequatur laboriosam?</p>
+                                    </div>
+                                </div>
+                                <div class="row info-coment mt-5">
+                                    <div class="col-md-12 col-sm-6">
+                                        <div class="d-flex">
+                                            <img src="./assets/images/foto-perfil-com.svg" class="img-fluid" alt="Perfil Person">
+                                            <div class="pt-3 ">
+                                                <p>Karina Solano</p>
+                                                <small class="text-muted">7 de julio de 2020 a las 3:13 pm</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row comment">
+                                        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur repellat sunt nulla quis officia. Veritatis officiis aut minus quam earum aliquam laboriosam quia nisi. Recusandae culpa, nostrum necessitatibus
+                                            vitae inventore fuga dignissimos error sed accusamus nemo. Facilis recusandae possimus, reprehenderit optio dicta reiciendis at cum qui, animi cupiditate consequatur laboriosam?</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-2 d-none d-md-block col-sm-12">
+                    <div class="row">
+                        <div class="links-share">
+                            <p>Compartir</p>
+                            <div class="d-inline-block text-center redes">
+                                <a href="#" class="nav-item nav-link"><img src="./assets/images/ig-dark.svg"></a>
+                                <a href="#" class="nav-item nav-link"><img src="./assets/images/fb-dark.svg"></a>
+                                <a href="#" class="nav-item nav-link"><img src="./assets/images/tw-dark.svg"></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <section class="contacto">
+            <img src="./assets/images/bg-destacados.svg" class="position-absolute img-fluid" alt="">
+            <div class="container">
+                <div class="card-contacto">
+                    <div class="form-contact justify-content-center">
+                        <h2>¿Necesitas más infomación?</h2>
+                        <div>
+                            <form>
+                                <div class="form-row">
+                                    <div class="form-group col-md-6">
+                                        <input type="text" placeholder="Nombre" class="form-control" id="inputEmail4">
+                                    </div>
+                                    <div class="form-group col-md-6">
+                                        <input type="email" class="form-control" placeholder="Email" id="inputPassword4">
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group col-md-6">
+                                        <input type="tel" class="form-control" id="inputAddress" placeholder="Teléfono">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <textarea class="form-control" placeholder="Mensaje" id="exampleFormControlTextarea1" rows="3"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <div class="form-check mt-4">
+                                        <input class="form-check-input inputcheck" type="checkbox" value="" id="invalidCheck2" required>
+                                        <label class="form-check-label text-term" for="invalidCheck2">
+                                    Al presionar el "ENVIAR" confirmas que leido, entendido y aceptado las condiciones de nuestra Política de Privacidad mostradas en este <a href="#">LINK</a> 
+                                </label>
+                                    </div>
+                                </div>
+                                <div class="d-flex mt-4">
+                                    <button type="submit" class="btn btn-dark">Enviar</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="info-contact bg-btn">
+                        <div>
+                            <h2><b>Ivercasa</b> Inmobiliaria</h2>
+                            <p class="mt-4">ic@ivercasa.com</p>
+                            <p><a href="#">http://www.ivercasa.com</a></p>
+                        </div>
+                        <div>
+                            <p class="mt-4">958 535 455 - </p>
+                            <p>Acera del Darro 10, 2<sup>a</sup> planta Granada 18005 <br> (Granada)</p>
+                        </div>
+                        <div class="text-left">
+                            <button class="btn btn-outline-light btn-maps" href="#"><img src="./assets/images/google.svg" class="img-google" alt="Google">Ver en Google maps</button>
+                        </div>
+                        <div>
+                            <a href="#">
+                                <img src="./assets/images/Logo.svg" class="logof d-flex justify-content-center mt-3 mb-3 img-fluid" alt="Company Logo">
+                            </a>
+                        </div>
+                        <div class="row d-flex mr-auto mt-3 redess">
+                            <a href="#" class="nav-item nav-link"><img src="./assets/images/fb-mobile.svg"></a>
+                            <a href="#" class="nav-item nav-link"><img src="./assets/images/ig-mobile.svg"></a>
+                            <!-- <a href="#" class="nav-item nav-link"><img src="./assets/images/tw-mobile.svg"></a> -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="container-fluid footer-home pt-5">
+        <div class="d-flex">
+            <div class="mr-4">
+                <p>Términos y condiciones</p>
+            </div>
+            <div class="">
+                <p>Politica de privacidad</p>
+            </div>
+        </div>
+        <p>&copy; 2020 Ivercasa</p>
+        <p> todos los derechos reservados</p>
+    </footer>
+
+    <!-- Footer -->
+    <!-- <footer class="container-fluid footer">
+        <div class="footer-grid bg-btn ">
+            <div class="pt-5 pt-lg-5 pt-md-5 pl-md-5 pt-xs-0 pt-sm-5 d-block text-justify">
+                <div class="">
+                    <h2 class="tit-emp"><b>Ivercasa</b> Inmobiliaria</h2>
+                    <p class="mt-4">ic@ivercasa.com</p>
+                    <p><a href="#">http://www.ivercasa.com</a></p>
+                </div>
+                <div>
+                    <p class="mt-4">958 535 455 - </p>
+                    <p>Acera del Darro 10, 2 planta Granada 18005 <br> (Granada)</p>
+                </div>
+            </div>
+            <div class="pt-5 pt-lg-5 pt-md-5 pl-md-5 pt-xs-0 pt-sm-3 d-block text-justify">
+                <h2>Opciones</h2>
+                <div class="mt-4">
+                    <p>Alertas</p>
+                    <p>Politicas de privacidad</p>
+                    <p>Consejo legal</p>
+                </div>
+            </div>
+            <div class="pt-5 pt-lg-5 pt-md-5 pl-md-5 pt-xs-0 pt-sm-4 pb-sm-5 d-block text-justify">
+                <div>
+                    <a href="#">
+                        <img src="./assets/images/Logo.svg" class="d-flex justify-content-center m-auto w-100 h-100 img-fluid" alt="Company Logo">
+                    </a>
+                </div>
+                <div class="row d-flex mr-auto mt-5 mt-md-5 mt-lg-5 mt-md-0">
+                    <a href="#" class="nav-item nav-link"><img src="./assets/images/ig-mobile.svg"></a>
+                    <a href="#" class="nav-item nav-link"><img src="./assets/images/fb-mobile.svg"></a>
+                    <a href="#" class="nav-item nav-link"><img src="./assets/images/tw-mobile.svg"></a>
+                </div>
+            </div>
+        </div>
+        <p class="mt-4">&copy; 2020 Ivercasa, todos los derechos reservados</p>
+    </footer> -->
+
+    <!-- <footer class="container-fluid footer">
+        <div class="footer-grid bg-btn ">
+            <div class="pt-5 pt-lg-5 pt-md-5 pl-md-5 pt-xs-0 pt-sm-5 d-block text-justify">
+                <div class="">
+                    <h2 class="tit-emp"><b>Ivercasa</b> Inmobiliaria</h2>
+                    <p class="mt-4">ic@ivercasa.com</p>
+                    <p><a href="#">http://www.ivercasa.com</a></p>
+                </div>
+                <div>
+                    <p class="mt-4">958 535 455 - </p>
+                    <p>Acera del Darro 10, 2 planta Granada 18005 (Granada)</p>
+                </div>
+            </div>
+            <div class="pt-5 pt-lg-5 pt-md-5 pl-md-5 pt-xs-0 pt-sm-3 d-block text-justify">
+                <h2 class="opc">Opciones</h2>
+                <div class="mt-4">
+                    <p>Alertas</p>
+                    <p>Politicas de privacidad</p>
+                    <p>Consejo legal</p>
+                </div>
+            </div>
+            <div class="pt-5 pt-lg-5 pt-md-5 pl-md-5 pt-xs-0 pt-sm-4 pb-sm-5 d-block text-justify">
+                <div>
+                    <a href="#">
+                        <img src="./assets/images/Logo.svg" class="d-flex justify-content-center img-logof img-fluid" alt="Company Logo">
+                    </a>
+                </div>
+                <div class="row d-flex mr-auto mt-5 mt-md-5 mt-lg-5 mt-md-0">
+                    <a href="#" class="nav-item logoredes"><img src="./assets/images/ig-mobile.svg"></a>
+                    <a href="#" class="nav-item logoredes"><img src="./assets/images/fb-mobile.svg"></a>
+                    <a href="#" class="nav-item logoredes"><img src="./assets/images/tw-mobile.svg"></a>
+                </div>
+            </div>
+        </div>
+        <p class="mt-5">&copy; 2020 Ivercasa, todos los derechos reservados</p>
+    </footer> -->
+
+    <!-- Importación de archivos Javascript -->
+    <script src="./assets/js/jquery-3.5.1.min.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <script src="./assets/js/bootstrap-select.min.js"></script>
+    <script src="./assets/fontawesome/all.min.js"></script>
+    <script src="./assets/js/functions.js"></script>
+
+</body>
+
+</html>
